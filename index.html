@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stormbreakers</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/vHmg3zXD/stormbreakers-removebg-preview.png">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", sans-serif;
+            background: white;
+            color: #111;
+            text-transform: lowercase;
+        }
+
+        header {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 140px;
+            user-select: none;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 300;
+            margin-top: 20px;
+            letter-spacing: 2px;
+        }
+
+        .section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.7;
+            font-size: 1.2rem;
+        }
+
+        .hero {
+            margin-top: 40px;
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+
+        .divider {
+            width: 80%;
+            max-width: 800px;
+            height: 1px;
+            background: #111;
+            margin: 60px auto;
+            opacity: 0.1;
+        }
+
+        .subheading {
+            font-size: 2rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .game-title {
+            font-weight: 600;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .team-card {
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 12px;
+            padding: 20px;
+            background: #fafafa;
+        }
+
+        .team-card h3 {
+            margin-top: 0;
+            font-weight: 500;
+            font-size: 1.3rem;
+        }
+
+        .team-card p {
+            margin: 8px 0 0 0;
+            opacity: 0.8;
+        }
+
+        .devlog-entry {
+            margin-bottom: 35px;
+            padding-left: 10px;
+            border-left: 4px solid #111;
+            background: #f5f5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+        }
+
+        .devlog-entry h4 {
+            margin: 0;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .devlog-entry p {
+            margin: 10px 0 0 0;
+        }
+
+        .discord-container {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        footer {
+            margin-top: 80px;
+            padding: 40px 20px;
+            text-align: center;
+            opacity: 0.6;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="https://i.postimg.cc/vHmg3zXD/stormbreakers-removebg-preview.png" alt="stormbreakers logo">
+    <h1>stormbreakers</h1>
+    <div class="hero">
+        an independent game collective crafting experimental worlds, strange systems, and digital chaos  
+        from minimal resources and maximum imagination.
+    </div>
+</header>
+
+<div class="divider"></div>
+
+<section class="section">
+    <div class="subheading">our mission</div>
+    stormbreakers exists to push back against the idea that games need huge teams or giant budgets to matter.  
+    we build things because we can’t not build them.  
+    we chase ideas that feel risky, loud, handmade, and personal.  
+    everything we make is fueled by curiosity first, polish second, and community always.
+</section>
+
+<div class="divider"></div>
+
+<section class="section">
+    <div class="subheading">our current project: <span class="game-title">reloaded</span></div>
+
+    <p>
+        <span class="game-title">reloaded</span> is our in-house fps experiment —  
+        a fast, expressive, movement-heavy shooter with an attitude.  
+        it’s inspired by the modding era, twitch reflex chaos, and the kind of  
+        “i swear that was lag but it probably wasn’t” firefights that defined early multiplayer culture.
+    </p>
+
+    <p>
+        we’re building the game around player freedom:  
+        wall-kicks, momentum chaining, instant weapon swapping, and  
+        a sandbox of tools designed to make every match feel unscripted.  
+        nothing here is slow. nothing here is quiet.
+    </p>
+
+    <p>
+        development is still early, but the internal builds already feel  
+        like a caffeine overdose wrapped in a recoil pattern.  
+        stay tuned — this one’s going to take off.
+    </p>
+</section>
+
+<div class="divider"></div>
+
+<section class="section">
+    <div class="subheading">the team</div>
+
+    <div class="team-grid">
+        <div class="team-card">
+            <h3>lead designer</h3>
+            <p>oversees core mechanics, pacing, and general creative chaos.</p>
+        </div>
+
+        <div class="team-card">
+            <h3>lead programmer</h3>
+            <p>handles the engine work, systems logic, and breaks things so they can be fixed better.</p>
+        </div>
+
+        <div class="team-card">
+            <h3>sound & music</h3>
+            <p>crafts the sonic identity of reloaded: sharp, dirty, energetic.</p>
+        </div>
+
+        <div class="team-card">
+            <h3>art & environments</h3>
+            <p>builds worlds that feel lived in, messy, and stylish as hell.</p>
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section">
+    <div class="subheading">devlog</div>
+
+    <div class="devlog-entry">
+        <h4>11.20 – movement tests</h4>
+        <p>experimenting with velocity stacking and chained dash inputs.  
+        discovered a bug where players can slingshot themselves across the map.  
+        might… actually keep it.</p>
+    </div>
+
+    <div class="devlog-entry">
+        <h4>11.18 – weapon pass</h4>
+        <p>initial balancing on the burst pistol and the rail-style precision rifle.  
+        rail rifle still deletes people too hard. not fixing that yet.</p>
+    </div>
+
+    <div class="devlog-entry">
+        <h4>11.12 – map blockouts</h4>
+        <p>greyboxing two arenas: an abandoned metro loop and a small scrapyard.  
+        lots of verticality. lots of space to fly around.</p>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section">
+    <div class="subheading">join the community</div>
+    hop into our discord to follow development, drop feedback, or just exist  
+    in the same digital room as the weirdos currently building this thing.
+</section>
+
+<div class="discord-container">
+    <iframe 
+        src="https://discord.com/widget?id=1440729543626457122&theme=dark"
+        width="350" height="500" 
+        allowtransparency="true" 
+        frameborder="0"
+        sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+    </iframe>
+</div>
+
+<footer>
+    stormbreakers © 2025 — independently developed, community powered.
+</footer>
+
+</body>
+</html>
